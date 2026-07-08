@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LSPD Police ID</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:wght@400;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="id-card" class="id-card">
+        <!-- Wallet Hintergrundbild -->
+        <div class="wallet-background">
+            <img src="badge.png" alt="LSPD Wallet" class="wallet-img">
+        </div>
+        
+        <!-- Overlay für die Spielerdaten -->
+        <div class="id-overlay">
+            <div class="id-header">
+                <div class="id-title">LOS SANTOS POLICE</div>
+                <div class="id-subtitle">IDENTIFICATION CARD</div>
+            </div>
+            
+            <div class="id-divider"></div>
+            
+            <div class="info-row">
+                <span class="label">NAME:</span>
+                <span class="value" id="name">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">RANK:</span>
+                <span class="value" id="rank">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">BADGE #:</span>
+                <span class="value" id="badge-number">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">ID #:</span>
+                <span class="value" id="citizen-id">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">DOB:</span>
+                <span class="value" id="birth-date">-</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
